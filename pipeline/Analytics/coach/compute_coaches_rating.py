@@ -89,7 +89,7 @@ def compute_coach_rating(raw_coaching_list):
         list_compute_coach_rating_final.append(dict_final_list)
 
      
-    with open("data/raw/derived/coach_sample.json", "w") as jsonwritecoach: 
+    with open("data/raw/derived/coach_rating_sample.json", "w") as jsonwritecoach: 
         json.dump(list_compute_coach_rating_final, jsonwritecoach, indent = 4)
   
           

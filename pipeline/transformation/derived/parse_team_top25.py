@@ -6,7 +6,7 @@ import json
 project_root = Path(__file__).resolve().parents[3]
 sys.path.append(str(project_root))
 
-from pipeline.loaders.derived.load_team_top25 import load_team_top25
+from pipeline.scrapers.derived.team_top25 import fetch_team_top25
 
 def parse_team_top25(raw_team_top): 
     list_team_top25 = []
@@ -22,5 +22,5 @@ def parse_team_top25(raw_team_top):
         
     return list_team_top25
 
-val = load_team_top25()
-print(parse_team_top25(val)) 
+# val = fetch_team_top25()
+# print(parse_team_top25(val)) 

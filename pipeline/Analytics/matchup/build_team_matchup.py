@@ -26,7 +26,7 @@ from pipeline.transformation.cfbd.parse_rankings import parse_rankings
 from pipeline.transformation.cfbd.parse_prime_times import parse_prime_time
 
 # Context Features
-from pipeline.analytics.matchup.build_context_features import build_context_features
+from pipeline.analytics.context.build_context_features import build_context_features
 from pipeline.analytics.context.style_of_play import compute_style_of_play
 
 # Team matchup (merge + assemble + différentiels + final)

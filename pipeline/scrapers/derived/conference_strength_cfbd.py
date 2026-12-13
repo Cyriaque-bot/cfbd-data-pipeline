@@ -12,4 +12,4 @@ from pipeline.loaders.derived.load_conference_strength_cfbd import load_conferen
 def fetch_conference_strength_cfbd(): 
     return  load_conference_strength_cfbd()
 
-# print(conference_strength_cfbd())
+# print(fetch_conference_strength_cfbd())

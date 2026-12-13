@@ -1,0 +1,29 @@
+# Environnement virtuel
+venv/
+.env/
+.venv/
+env/
+fortestelearn/
+
+# Fichier Python  inutiles 
+__pycache__/
+*.pyc 
+testerparse.txt
+tester.xlsx
+NCAA_Football_Prediction.pptx
+
+Plan Global.docx
+# Fichier système
+.DS_Store
+Thumbs.db
+DatasetStructure.xlsx
+Data Engineering Project GeorgiaGames.docx
+~$an Global.docx
+~$ta Engineering Project GeorgiaGames.docx
+~WRL0646.tmp
+~WRL1704.tmp
+~WRL2996.tmp
+~WRL4055.tmp
+pipeline/Analytics/anal_coach_season.py
+pipeline/Analytics/anal_coach_season.py
+~$ta Engineering Project GeorgiaGames.docx

@@ -45,6 +45,8 @@ def load_conference_data():
                                 on = key_col_conf, 
                                 how = "left"
                             )
+
+    
     # return df_conf_init
 
     ##### loading our last file interconference 

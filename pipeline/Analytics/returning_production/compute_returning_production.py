@@ -138,7 +138,7 @@ def compute_returning_production(raw_production_team_n , raw_production_player_n
     )
 
     # final_offense 
-    df_ratios_offense["offense_score"] = df_ratios_offense[["passing_score", "rushing_score", "receiving_score"]].mean(axis = 1)
+    df_ratios_offense["offense_score"] = round(df_ratios_offense[["passing_score", "rushing_score", "receiving_score"]].mean(axis = 1), 2)
 
 
     # defense 
@@ -148,11 +148,13 @@ def compute_returning_production(raw_production_team_n , raw_production_player_n
                                                     "qb_hurries_ratio", "passes_defended_ratio","tackles_for_loss_ratio" 
                                                    ]]
 
-    df_ratios_defense["defense_score"]  = df_ratios_production_teams[[
+    df_ratios_defense["defense_score"]  = round(df_ratios_production_teams[[
                                                     "tackles_ratio",
                                                     "solo_tackles_ratio", "assisted_tackles_ratio","sacks_ratio",
                                                     "qb_hurries_ratio", "passes_defended_ratio","tackles_for_loss_ratio" 
-                                                   ]].mean(axis = 1)
+                                                   ]].mean(axis = 1), 
+                                                   2
+    )
     
    
 
@@ -209,7 +211,7 @@ def compute_returning_production(raw_production_team_n , raw_production_player_n
         how = "inner"
     )
 
-    df_ratio_special_team["special_team"] = df_ratio_special_team[["score_field_goal", "score_extra_point", "score_punting", "kick_return_score", "punt_return_score"]].mean(axis = 1)
+    df_ratio_special_team["special_team"] = round(df_ratio_special_team[["score_field_goal", "score_extra_point", "score_punting", "kick_return_score", "punt_return_score"]].mean(axis = 1), 2)
 
     # reducing the number of column 
     df_ratios_offense = df_ratios_offense[["team_id", "season", "offense_score"]]
@@ -227,7 +229,7 @@ def compute_returning_production(raw_production_team_n , raw_production_player_n
         how = "inner"
     )
 
-    df_returning_production["returning_production_score"] = df_returning_production[["offense_score", "defense_score", "special_team"]].mean(axis = 1)
+    df_returning_production["returning_production_score"] = round(df_returning_production[["offense_score", "defense_score", "special_team"]].mean(axis = 1), 2)
 
 
     # transform in json 
@@ -243,9 +245,9 @@ def compute_returning_production(raw_production_team_n , raw_production_player_n
 
 
 
-val_fetch_team_n = fetch_returning_production_team_n()
-val_fetch_team_n_1 = fetch_returning_production_team_n_1()
-parse_team_n = parse_returning_production_team_n(val_fetch_team_n)
-parse_team_n_1 = parse_returning_production_team_n_1(val_fetch_team_n_1)
+# val_fetch_team_n = fetch_returning_production_team_n()
+# val_fetch_team_n_1 = fetch_returning_production_team_n_1()
+# parse_team_n = parse_returning_production_team_n(val_fetch_team_n)
+# parse_team_n_1 = parse_returning_production_team_n_1(val_fetch_team_n_1)
 
-print(compute_returning_production(parse_team_n, parse_team_n_1))
+# print(compute_returning_production(parse_team_n, parse_team_n_1))
